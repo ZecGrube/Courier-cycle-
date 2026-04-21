@@ -1,0 +1,9 @@
+{
+  "name": "Courier Cycle 2.0: Ice Pulse",
+  "description": "A cybernetic bicycle maintenance assistant for winter couriers, featuring AI diagnostics and community hazard tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
